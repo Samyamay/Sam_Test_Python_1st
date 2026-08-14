@@ -1,5 +1,9 @@
 # Introduction to Retrieval Augmented Generation
 
+## HI Android app
+
+There is also a tiny Android app in [`android-hi-app`](./android-hi-app). After you install it on a phone, it opens to a screen that says **HI**. GitHub Actions builds an APK you can download from the Actions tab. See [`android-hi-app/README.md`](./android-hi-app/README.md) for install steps.
+
 This repository will introduce you to Retrieval Augmented Generation (RAG) with
 easy to use examples that you can build upon. The examples use Python with
 Jupyter Notebooks and CSV files. The vector database uses the Qdrant database
